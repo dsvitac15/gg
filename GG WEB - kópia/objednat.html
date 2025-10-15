@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objednať službu | GG Cleaning Martin</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left nav-links">
+      <a href="index.html">Domov</a>
+      <a href="sluzby.html">Služby</a>
+    </div>
+
+    <div class="logo">
+      <a href="index.html"><img src="images/ggphoto.png" alt="GG Photo logo"></a>
+    </div>
+
+    <div class="nav-right nav-links">
+      <a href="o-nas.html">O nás</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </nav>
+
+<!-- HLAVNÝ OBSAH -->
+  <section class="order-section">
+    <div class="order-content">
+      <h1>Objednať službu</h1>
+      <p>Vyplňte formulár nižšie a my sa vám ozveme čo najskôr.</p>
+
+      <form action="https://formspree.io/f/xblzzepj" method="get" class="order-form">
+          <input type="hidden" name="_next" value="dakujeme.html">
+        <label for="meno">Meno a priezvisko</label>
+        <input type="text" id="meno" name="meno" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefon">Telefón</label>
+        <input type="tel" id="telefon" name="telefon" required>
+
+        <label for="sluzba">Vyberte službu</label>
+        <select id="sluzba" name="sluzba" required>
+          <option value="">Vyberte si požadovanú službu</option>
+          <option value="nabytok">Tepovanie čalúneného nábytku</option>
+          <option value="sedacky">Tepovanie sedačiek</option>
+          <option value="koberce">Tepovanie kobercov</option>
+          <option value="auto">Tepovanie auta</option>
+          <option value="zvoz">Zvoz kobercov</option>
+        </select>
+
+        <label for="sprava">Doplňujúce informácie (nepovinné)</label>
+        <textarea id="sprava" name="sprava" rows="4" placeholder="Sem môžete napísať detaily o objednávke..."></textarea>
+
+        <button type="submit" class="cta">Odoslať objednávku</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>- &copy;2025 GG Cleaning Martin -</p>
+
+    </div>
+  </footer>
+</body>
+</html>

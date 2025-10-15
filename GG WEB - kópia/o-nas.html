@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O nás | GG Cleaning Martin</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left nav-links">
+      <a href="index.html">Domov</a>
+      <a href="sluzby.html">Služby</a>
+    </div>
+
+    <div class="logo">
+      <a href="index.html"><img src="images/ggphoto.png" alt="GG Photo logo"></a>
+    </div>
+
+    <div class="nav-right nav-links">
+      <a href="o-nas.html" class="active">O nás</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- HERO SEKCIa -->
+  <header class="hero hero-o-nas">
+    <div class="hero-content">
+      <h1>O nás</h1>
+      <p>Spoľahlivá čistota pre váš domov aj firmu. Starostlivosť o detail, ktorá robí rozdiel.</p>
+    </div>
+  </header>
+
+  <!-- SEKCIa: Kto sme -->
+  <section class="o-nas-content">
+    <div class="o-nas-text">
+      <h2>Kto sme</h2>
+      <p>
+        Sme tím profesionálov, ktorí sa zameriavajú na kvalitné hĺbkové čistenie čalúneného nábytku, kobercov a interiérov vozidiel. 
+        Našim cieľom je poskytnúť služby na najvyššej úrovni – s ohľadom na čistotu, zdravie a vašu spokojnosť.
+      </p>
+      <p>
+        Používame moderné čistiace stroje a ekologické prípravky, ktoré sú šetrné k prírode aj vašim materiálom. 
+        Každý zákazník je pre nás jedinečný a ku každej zákazke pristupujeme s osobným prístupom.
+      </p>
+    </div>
+    <div class="o-nas-img">
+      <img src="images/patamat.jpg" alt="Náš tím pri práci">
+    </div>
+  </section>
+
+  <!-- SEKCIa: Naše hodnoty -->
+  <section class="hodnoty">
+    <h2>Naše hodnoty</h2>
+    <div class="hodnoty-boxy">
+      <div class="hodnota">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star-icon lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+        <img src="images/kvalita.png" alt="Ikona kvality">
+        <h3>Kvalita</h3>
+        <p>Každý detail má význam. Čistota, ktorá vydrží.</p>
+      </div>
+
+      <div class="hodnota">
+        <img src="images/spolahlivost.png" alt="Ikona spoľahlivosti">
+        <h3>Spoľahlivosť</h3>
+        <p>Dodržiavame termíny, prídeme načas a vždy s úsmevom.</p>
+      </div>
+
+      <div class="hodnota">
+        <img src="images/komunikacia.png" alt="Ikona komunikácie">
+        <h3>Komunikácia</h3>
+        <p>Rýchlo reagujeme a s radosťou odpovieme na každú otázku.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCIa: Galéria -->
+  <section class="galeria">
+    <h2>Naša práca v praxi</h2>
+    <div class="galeria-boxy">
+      <img src="images/galeria1.jpg" alt="Čistenie koberca">
+      <img src="images/galeria2.jpg" alt="Tepovanie sedačky">
+      <img src="images/galeria3.jpg" alt="Hĺbkové čistenie auta">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 GG Cleaning Martin. Všetky práva vyhradené.</p>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+      <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+
+  <script>
+    const fadeElems = document.querySelectorAll('.fade-in');
+    
+    const appearOptions = {
+      threshold: 0.2,
+      rootMargin: "0px 0px -50px 0px"
+    };
+  
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('appear');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+  
+    fadeElems.forEach(elem => {
+      appearOnScroll.observe(elem);
+    });
+  </script>
+
+</body>
+</html>

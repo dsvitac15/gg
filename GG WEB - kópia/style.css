@@ -1,0 +1,1113 @@
+@font-face {
+  font-family: 'BBHSansBogle';
+  src: url('fonts/BBHSansBogle-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ZÁKLAD */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #f2f2f2;
+}
+
+/* 🔹 ZOZNAMY */
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul {
+  list-style: none; /* odstráni bodky v navigácii */
+}
+
+.box ul {
+  list-style: disc; /* zachová odrážky v boxoch */
+  padding-left: 20px;
+  color: #ccc;
+}
+
+/* 🔹 NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* logo v strede */
+  padding: 15px 20px;
+  background-color: #000;
+  border-bottom: 4px solid #fff;
+  position: relative;
+  gap: 40px; /* medzera medzi logo a menom */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left, .nav-right {
+  display: flex;
+  gap: 20px; /* medzera medzi odkazmi */
+}
+
+.logo {
+  flex: 0; /* logo nemení veľkosť */
+  margin: 0 40px; /* vzdialenosť od ľavej a pravej časti */
+}
+
+.logo img {
+  height: 60px;
+}
+
+/* odkazy */
+.nav-links a {
+  color: #c49a69;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+
+.nav-links a {
+  color: #c49a69;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.logo {
+  position: sticky;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo img {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+/* 🔹 HERO SEKCIa (HLAVNÁ STRÁNKA) */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 35vh;
+  padding: 20px;
+}
+
+.hero h1 {
+  color: #C49a69;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* 🔹 HERO SEKCIa (LEN PRE SLUZBY) */
+body.sluzby-page .hero {
+  margin-top: 10px; /* hero vyššie – bližšie k navbaru */
+  height: 25vh; /* o niečo nižšia výška, aby to pôsobilo kompaktnejšie */
+}
+
+body.o-nas-page .hero {
+  margin-top: 70px; /* hero vyššie – bližšie k navbaru */
+  height: 70vh; /* o niečo nižšia výška, aby to pôsobilo kompaktnejšie */
+}
+/* 🔹 CTA TLAČIDLO (ak ho niekedy pridáme späť) */
+.cta {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #C49a69;
+  color: #000;
+  font-weight: 600;
+  border-radius: 15px ;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.cta:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* 🔹 OBSAH – BOXY (napr. SLUŽBY) */
+.content {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.boxes {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+  max-width: 1400px;;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.box {
+  background-color: #000;
+  border: 10px solid #C49a69;
+  border-radius: 30px;
+  padding: 25px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(196, 154, 105, 0.4);
+}
+
+.box h3 a {
+  color: #c49a69;
+  text-decoration: none;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.box h3 a:hover {
+  color: #fff;
+}
+
+.box ul li {
+  list-style: none;
+  text-align: left;
+  margin: 6px 0;
+}
+
+/* 🔹 RESPONSÍVNE ÚPRAVY */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .logo img {
+    height: 50px;
+  }
+  .nav-links {
+    gap: 12px;
+  }
+}
+ /* doplnok len pre klikateľné boxy, môžeš nechať v tomto súbore alebo preniesť do style.css */
+ .box a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  height: 100%;
+  width: 100%;
+}
+.ako-funguje {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ako-funguje h2 {
+  color: #C49a69;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.step-box {
+  background-color: #111;
+  border: 2px solid #c49a69;
+  border-radius:50px;
+  padding: 25px;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-box:hover {
+  border-end-end-radius: 50px 0 50px 0;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(196, 154, 105, 0.5);
+}
+
+.step-box h3 {
+  color: #000
+  margin-bottom 15px;
+}
+
+.step-box p {
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+/* CTA box */
+.cta-box {
+  background-color: #C49a69; /* výrazná červená/zlatá farba */
+  color: #000;
+}
+
+.cta-box .cta-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #000;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.cta-box .cta-link:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Responzívne */
+@media (max-width: 768px) {
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* Kontajner boxov */
+.boxes {
+  display: flex;           /* všetky service vedľa seba */
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: nowrap;       /* nech sa nezalomuju */
+  overflow-x: auto;        /* horizontálny scroll, ak sa nezmestia */
+  padding: 20px;
+}
+
+/* Kontajner pre obrázok + box */
+.service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Obrázok nad boxom */
+.service-image {
+  width: 100%;
+  max-width: 220px; /* rovnaká šírka ako box */
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 10px;
+  pointer-events: none; /* žiadny hover efekt */
+}
+
+/* Box */
+.box {
+  width: 220px;
+  background-color: #111;
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(196, 154, 105, 0.4);
+}
+
+/* Responzívne */
+@media (max-width: 1200px) {
+  .boxes {
+    flex-wrap: wrap; /* zalomenie do viacerých riadkov na menších obrazovkách */
+    justify-content: center;
+  }
+}
+.footer {
+  background-color: #111;
+  border-top: 4px solid #fff;
+  padding:10px 10px;
+  position: relative;
+  text-align: center;
+  color: #ccc;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.footer .socials {
+  margin-top: 10px;
+}
+
+.footer .socials a {
+  margin: 0 8px;
+  display: inline-block;
+}
+
+.footer .socials img {
+  width: 24px;
+  height: 24px;
+  filter: invert(85%) sepia(10%) saturate(500%) hue-rotate(10deg);
+  transition: filter 0.3s ease;
+}
+
+.footer .socials img:hover {
+  filter: invert(60%) sepia(60%) saturate(500%) hue-rotate(10deg);
+}
+
+.gg-img {
+  display: block;          /* aby sa dal centrovať */
+  margin: 30px auto;       /* vertikálne odsadenie a horizontálne centrovanie */
+  max-width: 20%;          /* obrázok nebude presahovať 80% šírky obrazovky */
+  height: auto;            /* zachovanie proporcií */
+  border-radius: 10px;     /* zaoblené rohy, môžeš odstrániť ak nechceš */
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto; /* footer sa odsunie dolu */
+}
+
+----> OBJEDNAT.HTMl >----
+ 
+.hero-objednat {
+  background: url('images/hero-cleaning.png') center/cover no-repeat;
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.order-form {
+  width: 90%;
+  max-width: 400px;
+  margin: 60px auto;
+  background: #111;
+  padding: 40px;
+  border: 2px solid #c49a69;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.order-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: 000;
+}
+
+.order-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-form label {
+  font-weight: 500;
+  color: #c49a69;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  padding: 12px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.order-form button {
+  margin-top: 10px;
+  padding: 14px;
+  background-color: #c49a69;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.order-form button:hover {
+  background-color: green;
+}
+
+
+-Dakujeme- 
+
+
+.thank-you {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  text-align: center;
+}
+
+.thank-you-content h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  padding: 100px;
+  color: #c49a69;
+}
+
+.thank-you-content p {
+  font-size: 1.1rem;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.thank-you-content .cta {
+  background-color: #d62828;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.thank-you-content .cta:hover {
+  background-color: #b51f1f;
+  text-align: center;
+  align-items: center;
+}
+
+
+.order-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 70vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.order-content h1 {
+  color: #c49a69;
+  margin-bottom: 10px;
+}
+
+.order-content p {
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.order-form {
+  background-color: #111;
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+}
+
+.order-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c49a69;
+  font-weight: 500;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  outline: 2px solid #c49a69;
+}
+
+.order-form .cta {
+  display: inline-block;
+  background-color: #c49a69;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.order-form .cta:hover {
+  background-color: #fff;
+}
+
+.thanks-image img {
+  max-width: 200px; /* kontroluje veľkosť obrázka */
+  height: auto;
+  margin-bottom: 25px;
+  display: block;
+  align-items: center;
+}
+
+/* 🔹 SLUŽBY – jednotné boxy a zarovnanie */
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.box {
+  background-color: #111;
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center; /* text na stred */
+  flex: 1 1 250px;
+  max-width: 250px; /* rovnaká šírka */
+  min-height: 300px; /* rovnaká výška */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* zarovná obsah na stred vertikálne */
+  align-items: center; /* zarovná obsah horizontálne */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(196, 154, 105, 0.4);
+}
+
+.box h3 {
+  color: #c49a69;
+  margin-bottom: 15px;
+}
+
+.box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.box ul li {
+  margin: 6px 0;
+  color: #ccc;
+}
+
+
+
+NABYTOK
+
+/* Cenník tabuľka */
+.price-table {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: #111;
+  border: 5px solid #c49a69;;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.price-table th, .price-table td {
+  padding: 12px 20px;
+  text-align: center;
+  align-items: center;
+  color: #f2f2f2;
+}
+
+.price-table th {
+  background-color: #111
+}
+
+.price-table tr:nth-child(even) {
+  background-color: #111;
+}
+
+
+/* HERO OBRÁZOK */
+.hero-image {
+  display: block;       /* obrázok bude centrovaný */
+  margin: 20px auto 0;  /* 20px od textu hore, auto zboku */
+  max-width: 250px;     /* maximálna šírka obrázku */
+  width: 80%;           /* flexibilné prispôsobenie */
+  height: auto;         /* zachová proporcie */
+  border-radius: 10px;  /* jemné zaoblenie rohova */
+}
+
+.thanks-image {
+  display: block;       /* obrázok bude centrovaný */
+  margin: 20px auto 0;  /* 20px od textu hore, auto zboku */
+  max-width: 250px;     /* maximálna šírka obrázku */
+  width: 80%;           /* flexibilné prispôsobenie */
+  height: auto;         /* zachová proporcie */
+  border-radius: 10px;  /* jemné zaoblenie rohova */
+}
+
+
+/* 🔹 GALÉRIA */
+/* 🔹 GALÉRIA S ROZBALENÍM */
+.galeria {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #000;
+}
+
+.galeria h2 {
+  color: #C49a69;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.galeria-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.galeria-box {
+  width: 300px;
+  perspective: 1000px;
+}
+
+.galeria-front,
+.galeria-back {
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.6s ease;
+  backface-visibility: hidden;
+  position: absolute;
+  width: 300px;
+  height: 300px;
+}
+
+.galeria-front {
+  transform: rotateY(0deg);
+}
+
+.galeria-back {
+  transform: rotateY(180deg);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 40px;
+  background: #111;
+}
+
+.galeria-back img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.galeria-box {
+  position: relative;
+  height: 300px;
+}
+
+.galeria-box:hover .galeria-front {
+  transform: rotateY(180deg);
+}
+
+.galeria-box:hover .galeria-back {
+  transform: rotateY(360deg);
+}
+
+.galeria-front img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.galeria-front h3 {
+  color: #C49a69;
+  background-color: #111;
+  padding: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Responzívne */
+@media (max-width: 768px) {
+  .galeria-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+/* LIGHTBOX EFEKT */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox img {
+  max-width: 25%;
+  max-height: 25%;
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+}
+
+.lightbox:target {
+  display: flex;
+}
+
+.lightbox a {
+  display: block;
+}
+
+
+/* Základný layout pre footer vždy dole, ale nie fixed */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* hlavný obsah zaberá zvyšok výšky */
+}
+
+/* Štýl footeru */
+footer {
+  background-color: #111;
+  color: #c49a69;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 2px solid #c49a69;
+  width: 100%;
+}
+
+
+.hero-kontakt {
+  background-color: #000;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-kontakt h1 {
+  color: #c49a69;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-kontakt p {
+  color: #ccc;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Kontakt sekcia */
+.kontakt-section {
+  padding: 80px 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.kontakt-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Formulár */
+.kontakt-form, .kontakt-info {
+  flex: 1 1 45%;
+  background-color: #111;
+  border: 2px solid #c49a69;
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.kontakt-form h2, .kontakt-info h2 {
+  color: #c49a69;
+  margin-bottom: 15px;
+}
+
+.kontakt-form p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.kontakt-form input,
+.kontakt-form textarea {
+  width: 100%;
+  background-color: #222;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.kontakt-form button {
+  width: 100%;
+  background-color: #c49a69;
+  color: #000;
+  font-weight: 600;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.kontakt-form button:hover {
+  background-color: #fff;
+}
+
+/* Info sekcia */
+.kontakt-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.kontakt-info li {
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+.kontakt-info strong {
+  color: #c49a69;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: #c49a69;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+/* Mapa */
+.map-container {
+  border: 2px solid #c49a69;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 400px;
+  border: none;
+}
+
+/* Responsívne */
+@media (max-width: 900px) {
+  .kontakt-container {
+    flex-direction: column;
+  }
+}
+
+
+/* 🔹 O NÁS STRÁNKA */
+.hero-o-nas {
+  height: 50vh;
+  background: url('images/cleaning-bg.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.o-nas-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.o-nas-text {
+  flex: 1 1 400px;
+}
+
+.o-nas-text h2 {
+  color: #C49a69;
+  margin-bottom: 20px;
+}
+
+.o-nas-text p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.o-nas-img img {
+  width: 350px;
+  border-radius: 10px;
+  border: 2px solid #C49a69;
+}
+
+/* Hodnoty */
+.hodnoty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hodnoty h2 {
+  color: #C49a69;
+  margin-bottom: 40px;
+}
+
+.hodnoty-boxy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.hodnota {
+  background: #111;
+  border: 2px solid #C49a69;
+  border-radius: 10px;
+  padding: 25px;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hodnota:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(196, 154, 105, 0.4);
+}
+
+.hodnota img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.hodnota h3 {
+  color: #C49a69;
+  margin-bottom: 10px;
+}
+
+.hodnota p {
+  color: #ccc;
+}
+
+/* Galéria */
+.galeria {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.galeria h2 {
+  color: #C49a69;
+  margin-bottom: 30px;
+}
+
+.galeria-boxy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.galeria-boxy img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid #C49a69;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.galeria-boxy img:hover {
+  transform: scale(1.05);
+}
+
+
+/* 🔹 Fade-in animácia */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}

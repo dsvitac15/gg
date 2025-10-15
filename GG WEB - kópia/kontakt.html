@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | GG Cleaning Martin</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left nav-links">
+      <a href="index.html">Domov</a>
+      <a href="sluzby.html">Služby</a>
+    </div>
+
+    <div class="logo">
+      <a href="index.html"><img src="images/ggphoto.png" alt="GG Cleaning logo"></a>
+    </div>
+
+    <div class="nav-right nav-links">
+      <a href="o-nas.html">O nás</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero hero-kontakt">
+    <div class="hero-content">
+      <h1>Kontaktujte nás</h1>
+      <p>Radi sa postaráme o čistotu vášho domova, kancelárie či auta.  
+      Vyplňte formulár, napíšte nám alebo nám jednoducho zavolajte.</p>
+    </div>
+  </header>
+
+  <!-- KONTAKTNÁ SEKCIa -->
+  <section class="kontakt-section">
+    <div class="kontakt-container">
+
+      <!-- FORMULÁR -->
+      <div class="kontakt-form">
+        <h2>Napíšte nám správu</h2>
+        <p>Máte otázky alebo záujem o cenovú ponuku? Odpovieme čo najskôr.</p>
+
+        <form action="https://formspree.io/f/xblzzepj" method="POST">
+          <input type="text" name="name" placeholder="Vaše meno" required>
+          <input type="email" name="email" placeholder="Váš e-mail" required>
+          <input type="tel" name="phone" placeholder="Vaše telefónne číslo (nepovinné)">
+          <textarea name="message" placeholder="Vaša správa..." rows="5" required></textarea>
+          <button type="submit">Odoslať správu</button>
+        </form>
+      </div>
+
+      <!-- INFO BLOK -->
+      <div class="kontakt-info">
+        <h2>Naše údaje</h2>
+        <p>Nech už ide o čistenie kobercov, sedačiek alebo áut — sme tu pre vás.</p>
+
+        <ul>
+          <li><strong>📞 Telefón:</strong> +421 919 395 040 | +421 915 446 824</li>
+          <li><strong>✉️ E-mail:</strong> ggcleanmartin@gmail.com</li>
+          <li><strong>📍 Adresa:</strong> Martin, Slovensko</li>
+          <li><strong>🕒 Otváracie hodiny:</strong><br>Pon – Pia: 8:00 – 18:00</li>
+        </ul>
+
+        <div class="social-links">
+          <p>Sledujte nás:</p>
+          <a href="https://www.facebook.com/profile.php?id=61578197321602" target="_blank">Facebook</a> |
+          <a href="https://www.instagram.com/gg_cleaning_mt/" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAPA -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps?q=Martin,Slovensko&output=embed"></iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 GG Cleaning Martin | Všetky práva vyhradené</p>
+  </footer>
+</body>
+</html>
